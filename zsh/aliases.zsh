@@ -3,6 +3,7 @@
 
 # eza: modern replacement for ls (brew install eza)
 if command -v eza >/dev/null 2>&1; then
+  alias lg="lazygit"
   alias ls="eza --icons --group-directories-first"
   alias ll="eza -l --total-size --icons --git --group-directories-first"
   alias la="eza -la --total-size --icons --git --group-directories-first"
