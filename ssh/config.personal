@@ -1,0 +1,13 @@
+# Personal hosts (home network)
+
+Host plex
+    HostName 10.0.30.15
+    User shady
+
+Host omv
+    HostName 192.168.10.15
+    User root
+
+Host kvm-dmz
+    HostName 10.0.30.10
+    User shady

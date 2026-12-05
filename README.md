@@ -11,6 +11,7 @@ Keybindings are listed in [`shortcuts.md`](shortcuts.md).
 | `nvim/` | Neovim | `~/.config/nvim` |
 | `lazygit/config.yml` | Lazygit | `~/Library/Application Support/lazygit/config.yml` |
 | `starship/starship.toml` | Starship (prompt) | `~/.config/starship.toml` |
+| `ssh/` | SSH (work and personal hosts) | `~/.ssh/config` |
 | `zsh/aliases.zsh` | zsh aliases (eza) | sourced from `~/.zshrc`, not linked |
 
 ## 1. Install the tools
@@ -68,7 +69,12 @@ ln -s "$DOTFILES/ghostty/config.ghostty" ~/.config/ghostty/config.ghostty
 ln -s "$DOTFILES/nvim"                   ~/.config/nvim
 ln -s "$DOTFILES/lazygit/config.yml"     "$HOME/Library/Application Support/lazygit/config.yml"
 ln -s "$DOTFILES/starship/starship.toml" ~/.config/starship.toml
+ln -s "$DOTFILES/ssh/config"             ~/.ssh/config
 ```
+
+### SSH hosts
+
+`ssh/config` includes `ssh/config.widetech` (work hosts) and `ssh/config.personal` (home network) straight from this repo, so the clone must stay at `~/projects/dotfiles`.
 
 ## 4. Hook into zsh
 

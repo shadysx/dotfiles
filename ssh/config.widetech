@@ -1,0 +1,41 @@
+# Work hosts (Widetech)
+
+Host wide-dev-box-1
+    HostName 172.31.13.15
+    User wide-dev-user
+
+Host wide-dev-box-2
+    HostName 172.31.13.14
+    User wide-dev-user
+
+Host ansible
+    HostName 172.31.9.168
+    User root
+
+Host wide-platform-debian-test
+    HostName 172.31.9.179
+    User svc
+
+Host widetech-infra
+    HostName 172.31.9.182
+    User svc
+
+Host widetech-hosting
+    HostName 172.31.9.173
+    User svc
+
+Host widetech-ansible
+    HostName 172.31.9.168
+    User root
+
+Host widetech-ci
+    HostName 172.31.9.165
+    User svc
+
+Host widetech-db
+    HostName 172.31.9.140
+    User svc
+
+Host wide-platform-debian
+    HostName 172.31.13.50
+    User svc

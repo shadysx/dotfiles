@@ -1,0 +1,5 @@
+# Shared SSH config. Hosts are split by context in the files below.
+
+# Must stay above any Host block so their hosts apply everywhere
+Include ~/projects/dotfiles/ssh/config.widetech
+Include ~/projects/dotfiles/ssh/config.personal

@@ -7,6 +7,7 @@ Configs for Ghostty, Lazygit, Neovim and Starship, linked into place with symlin
 - `zsh/aliases.zsh` and `zsh/fzf.zsh` are not symlinked: `~/.zshrc` sources them directly from this repo
 - `lazygit/config.yml` -> `~/Library/Application Support/lazygit/config.yml` (macOS) or `~/.config/lazygit/config.yml` (Linux)
 - `nvim/` -> `~/.config/nvim`
+- `ssh/config` -> `~/.ssh/config`: it includes `ssh/config.widetech` (work hosts) and `ssh/config.personal` (home hosts) from this repo
 
 ## Keep `shortcuts.md` up to date
 
