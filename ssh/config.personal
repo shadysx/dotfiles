@@ -15,3 +15,7 @@ Host kvm-dmz
 Host kvm-lan
     HostName 10.0.10.10
     User shady
+
+Host ardn-bnb-vps
+    HostName 92.112.192.172
+    User root
