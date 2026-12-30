@@ -1,8 +1,9 @@
 # Personal hosts (home network)
 
-Host plex
+# Plex and Jellyfin
+Host media plex
     HostName 10.0.30.15
-    User shady
+    User debian
 
 Host omv
     HostName 192.168.10.15
@@ -13,9 +14,13 @@ Host kvm-dmz
     User shady
 
 Host kvm-lan
-    HostName 10.0.10.10
-    User shady
+    HostName 192.168.10.10
+    User root
 
 Host ardn-bnb-vps
     HostName 92.112.192.172
     User root
+
+Host home-infra
+    HostName 10.0.30.5
+    User shady
